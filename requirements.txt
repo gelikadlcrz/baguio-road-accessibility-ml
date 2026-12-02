@@ -10,3 +10,6 @@ pyproj>=3.6,<4
 matplotlib>=3.8,<4
 osmnx>=2.0,<3
 pytest>=8.0,<10
+scikit-learn==1.6.1
+scipy
+joblib
